@@ -1,0 +1,13 @@
+body {
+  background: #0F172A;
+  color: white;
+  font-family: Arial;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 768px) {
+
+}
